@@ -4,7 +4,7 @@
 
 shopping-list uses React, TypeScript, and MUI.
 
-View a live demo [here](https://shopping-list-red-six.vercel.app/)!
+View a live demo [here](https://shopping-list-app.camcobb.com/)!
 
 Features:
 
